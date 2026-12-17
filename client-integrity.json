@@ -1,60 +1,60 @@
 {
-    "schemaVersion":  1,
-    "protocolVersion":  1,
-    "serverId":  "MyRPG-1.21.1",
-    "packVersion":  "eb5077c5f898d5960ff7f18104d876ed1ec3dbfc44fee33a3a0dd1ba751f55c5",
-    "mods":  [
-                 {
-                     "moduleId":  "generated.fabricmod:fabric-api:0.116.10+1.21.1@jar",
-                     "id":  "fabric-api",
-                     "version":  "0.116.10+1.21.1",
-                     "size":  2425988,
-                     "sha256":  "af0eb792940568fdb1f37bb65a2599773bc47d2010aedf5ec5ed0bd3b6fc40e6"
-                 },
-                 {
-                     "moduleId":  "software.bernie:geckolib:4.8.3@jar",
-                     "id":  "geckolib",
-                     "version":  "4.8.3",
-                     "size":  653263,
-                     "sha256":  "8787e90e26f68dc9101685c010b3d65a92dbca6c6f5c533c7e4650d2ec1f721a"
-                 },
-                 {
-                     "moduleId":  "com.hyfata.najoan:koreanpatch:1.9.6+mc1.21@jar",
-                     "id":  "koreanpatch",
-                     "version":  "1.9.6+mc1.21",
-                     "size":  649989,
-                     "sha256":  "dd04e88e4dbf607ad297eb228f9570af96ff34c8e1f0a06137bfd35fb69f0f12"
-                 },
-                 {
-                     "moduleId":  "com.zigythebird.playeranim:player_animation_library:1.1.5+mc.1.21.1@jar",
-                     "id":  "player_animation_library",
-                     "version":  "1.1.5+mc.1.21.1",
-                     "size":  1155693,
-                     "sha256":  "17757721cecf8420fe6cec19ece487432ea1890f3c7c5e07b000145a17d8e882"
-                 },
-                 {
-                     "moduleId":  "com.kalrojack.rpgproject:rpg-project:1.0.0@jar",
-                     "id":  "rpg-project",
-                     "version":  "1.0.0",
-                     "size":  5199682,
-                     "sha256":  "71296e91520f02e527c4fc37e4269ba494a27c03e895db9e2826f6b405fc9c18"
-                 },
-                 {
-                     "moduleId":  "net.caffeinemc.mods:sodium:0.6.13+mc1.21.1@jar",
-                     "id":  "sodium",
-                     "version":  "0.6.13+mc1.21.1",
-                     "size":  1297761,
-                     "sha256":  "e04599514d88e41765f710eeba59e3814909833396bc11b977f48fc2e7e50353"
-                 }
-             ],
-    "optionalMods":  [
-                         {
-                             "id":  "replaymod",
-                             "version":  "1.21-2.6.19",
-                             "size":  13883775,
-                             "sha256":  "35419bb6edaa9c8d49982cc8be54c4e58f7979323551013a0eaa44d2cacde193",
-                             "fileName":  "replaymod-1.21-2.6.19.jar",
-                             "sourceUrl":  "https://www.curseforge.com/minecraft/mc-mods/replay-mod-fabric-and-forge/files/5707655"
-                         }
-                     ]
+  "schemaVersion": 1,
+  "protocolVersion": 1,
+  "serverId": "MyRPG-1.21.1",
+  "packVersion": "7d829a2f7797b88012c9892261927ce1fb129fae21c77673ed3e279163987a67",
+  "mods": [
+    {
+      "moduleId": "generated.fabricmod:fabric-api:0.116.10+1.21.1@jar",
+      "id": "fabric-api",
+      "version": "0.116.10+1.21.1",
+      "size": 2425988,
+      "sha256": "af0eb792940568fdb1f37bb65a2599773bc47d2010aedf5ec5ed0bd3b6fc40e6"
+    },
+    {
+      "moduleId": "software.bernie:geckolib:4.8.3@jar",
+      "id": "geckolib",
+      "version": "4.8.3",
+      "size": 653263,
+      "sha256": "8787e90e26f68dc9101685c010b3d65a92dbca6c6f5c533c7e4650d2ec1f721a"
+    },
+    {
+      "moduleId": "com.hyfata.najoan:koreanpatch:1.9.6+mc1.21@jar",
+      "id": "koreanpatch",
+      "version": "1.9.6+mc1.21",
+      "size": 649989,
+      "sha256": "dd04e88e4dbf607ad297eb228f9570af96ff34c8e1f0a06137bfd35fb69f0f12"
+    },
+    {
+      "moduleId": "com.zigythebird.playeranim:player_animation_library:1.1.5+mc.1.21.1@jar",
+      "id": "player_animation_library",
+      "version": "1.1.5+mc.1.21.1",
+      "size": 1155693,
+      "sha256": "17757721cecf8420fe6cec19ece487432ea1890f3c7c5e07b000145a17d8e882"
+    },
+    {
+      "moduleId": "com.kalrojack.rpgproject:rpg-project:1.0.0@jar",
+      "id": "rpg-project",
+      "version": "1.0.0",
+      "size": 5242542,
+      "sha256": "cc2fc0527adac69373c0ecb7fc238ebb39874476d15efa4b73b6f6ffa125ddf5"
+    },
+    {
+      "moduleId": "net.caffeinemc.mods:sodium:0.6.13+mc1.21.1@jar",
+      "id": "sodium",
+      "version": "0.6.13+mc1.21.1",
+      "size": 1297761,
+      "sha256": "e04599514d88e41765f710eeba59e3814909833396bc11b977f48fc2e7e50353"
+    }
+  ],
+  "optionalMods": [
+    {
+      "id": "replaymod",
+      "version": "1.21-2.6.19",
+      "size": 13883775,
+      "sha256": "35419bb6edaa9c8d49982cc8be54c4e58f7979323551013a0eaa44d2cacde193",
+      "fileName": "replaymod-1.21-2.6.19.jar",
+      "sourceUrl": "https://www.curseforge.com/minecraft/mc-mods/replay-mod-fabric-and-forge/files/5707655"
+    }
+  ]
 }
