@@ -126,6 +126,16 @@
                                                          }
                                         },
                                         {
+                                            "id":  "generated.fabricmod:iris:1.8.8+mc1.21.1@jar",
+                                            "name":  "Iris",
+                                            "type":  "FabricMod",
+                                            "artifact":  {
+                                                             "size":  2690177,
+                                                             "url":  "https://kkakkkak1.github.io/ardenworld-launcher-files/servers/MyRPG-1.21.1/fabricmods/required/iris-fabric-1.8.8+mc1.21.1.jar",
+                                                             "MD5":  "1179fe09b9ba970e84ed59259adfe65a"
+                                                         }
+                                        },
+                                        {
                                             "id":  "com.hyfata.najoan:koreanpatch:1.9.6+mc1.21@jar",
                                             "name":  "Korean Patch",
                                             "type":  "FabricMod",
@@ -150,9 +160,9 @@
                                             "name":  "RPG Project",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  5242542,
+                                                             "size":  5249740,
                                                              "url":  "https://kkakkkak1.github.io/ardenworld-launcher-files/servers/MyRPG-1.21.1/fabricmods/required/rpg-project-1.0.0-client.jar",
-                                                             "MD5":  "94678a5e0bf424018c8fbc2cfe3a6683"
+                                                             "MD5":  "279914fa53c258ef9871fb408e0ed326"
                                                          }
                                         },
                                         {
@@ -171,8 +181,8 @@
                                             "type":  "File",
                                             "artifact":  {
                                                              "size":  239518839,
-                                                             "url":  "https://github.com/kkakkkak1/ardenworld-launcher-files/releases/download/assets-1.0.0-5a0070f82c6df021/rpg-project-assets-1.0.0.rpa",
-                                                             "MD5":  "bdcd57ac9e8157cb13bdb1abf15de42c",
+                                                             "url":  "https://github.com/kkakkkak1/ardenworld-launcher-files/releases/download/assets-1.0.0-0b2748f9324b02ff/rpg-project-assets-1.0.0.rpa",
+                                                             "MD5":  "70cae07f3168e883d7749b4b5edf8ab3",
                                                              "path":  "arden-assets/rpg-project-assets-1.0.0.rpa"
                                                          }
                                         },
@@ -181,10 +191,42 @@
                                             "name":  "iris.properties",
                                             "type":  "File",
                                             "artifact":  {
-                                                             "size":  297,
+                                                             "size":  188,
                                                              "url":  "https://kkakkkak1.github.io/ardenworld-launcher-files/servers/MyRPG-1.21.1/files/config/iris.properties",
-                                                             "MD5":  "5c7634c370de1277634777bc2cd88084",
                                                              "path":  "config/iris.properties"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "GPL-3.0.txt",
+                                            "name":  "GPL-3.0.txt",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  35147,
+                                                             "url":  "https://kkakkkak1.github.io/ardenworld-launcher-files/servers/MyRPG-1.21.1/files/licenses/GPL-3.0.txt",
+                                                             "MD5":  "d32239bcb673463ab874e80d47fae504",
+                                                             "path":  "licenses/GPL-3.0.txt"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "Iris-MakeUp-NOTICE.txt",
+                                            "name":  "Iris-MakeUp-NOTICE.txt",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  1177,
+                                                             "url":  "https://kkakkkak1.github.io/ardenworld-launcher-files/servers/MyRPG-1.21.1/files/licenses/Iris-MakeUp-NOTICE.txt",
+                                                             "MD5":  "fe6490d1ced752649f5b1bc8a5fccfdb",
+                                                             "path":  "licenses/Iris-MakeUp-NOTICE.txt"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "LGPL-3.0.txt",
+                                            "name":  "LGPL-3.0.txt",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  7652,
+                                                             "url":  "https://kkakkkak1.github.io/ardenworld-launcher-files/servers/MyRPG-1.21.1/files/licenses/LGPL-3.0.txt",
+                                                             "MD5":  "3000208d539ec061b899bce1d9ce9404",
+                                                             "path":  "licenses/LGPL-3.0.txt"
                                                          }
                                         },
                                         {
@@ -192,20 +234,30 @@
                                             "name":  "options.txt",
                                             "type":  "File",
                                             "artifact":  {
-                                                             "size":  293,
+                                                             "size":  433,
                                                              "url":  "https://kkakkkak1.github.io/ardenworld-launcher-files/servers/MyRPG-1.21.1/files/options.txt",
                                                              "path":  "options.txt"
                                                          }
                                         },
                                         {
-                                            "id":  "MakeUp-UltraFast-9.5b.zip",
-                                            "name":  "MakeUp-UltraFast-9.5b.zip",
+                                            "id":  "MakeUp-UltraFast-9.5c-Low-Limited.zip",
+                                            "name":  "MakeUp-UltraFast-9.5c-Low-Limited.zip",
                                             "type":  "File",
                                             "artifact":  {
-                                                             "size":  398836,
-                                                             "url":  "https://kkakkkak1.github.io/ardenworld-launcher-files/servers/MyRPG-1.21.1/files/shaderpacks/MakeUp-UltraFast-9.5b.zip",
-                                                             "MD5":  "5f3d308949f6e834c1e8cf6a3d461837",
-                                                             "path":  "shaderpacks/MakeUp-UltraFast-9.5b.zip"
+                                                             "size":  398730,
+                                                             "url":  "https://kkakkkak1.github.io/ardenworld-launcher-files/servers/MyRPG-1.21.1/files/shaderpacks/MakeUp-UltraFast-9.5c-Low-Limited.zip",
+                                                             "MD5":  "9a6e2def189c0e30b9054d4980650522",
+                                                             "path":  "shaderpacks/MakeUp-UltraFast-9.5c-Low-Limited.zip"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "MakeUp-UltraFast-9.5c-Low-Limited.zip.txt",
+                                            "name":  "MakeUp-UltraFast-9.5c-Low-Limited.zip.txt",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  66,
+                                                             "url":  "https://kkakkkak1.github.io/ardenworld-launcher-files/servers/MyRPG-1.21.1/files/shaderpacks/MakeUp-UltraFast-9.5c-Low-Limited.zip.txt",
+                                                             "path":  "shaderpacks/MakeUp-UltraFast-9.5c-Low-Limited.zip.txt"
                                                          }
                                         }
                                     ]

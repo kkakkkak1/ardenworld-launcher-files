@@ -12,3 +12,6 @@ key_key.chat:key.keyboard.enter
 key_key.command:key.keyboard.slash
 skipMultiplayerWarning:true
 tutorialStep:none
+key_iris.keybind.reload:key.keyboard.f7
+key_iris.keybind.toggleShaders:key.keyboard.f8
+key_iris.keybind.shaderPackSelection:key.keyboard.o

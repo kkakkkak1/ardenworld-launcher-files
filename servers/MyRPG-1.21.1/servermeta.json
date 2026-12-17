@@ -18,7 +18,9 @@
         "files"
       ],
       "patterns": [
-        "options.txt"
+        "options.txt",
+        "config/iris.properties",
+        "shaderpacks/MakeUp-UltraFast-9.5c-Low-Limited.zip.txt"
       ]
     }
   ]

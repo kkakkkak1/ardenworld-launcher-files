@@ -1,1 +1,3 @@
 servers/MyRPG-1.21.1/files/config/iris.properties text eol=lf
+servers/MyRPG-1.21.1/files/**/*.txt text eol=lf
+servers/MyRPG-1.21.1/files/options.txt text eol=lf

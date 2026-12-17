@@ -1,0 +1,20 @@
+Arden World shader distribution
+
+MakeUp - Ultra Fast 9.5c by Javier Garduño (javiergcim), LGPL-3.0-or-later
+https://modrinth.com/shader/makeup-ultra-fast-shaders/version/9.5c
+https://github.com/javiergcim/MakeUpUltraFast
+Modified by Arden World on 2026-12-18. The full editable shader sources are in
+shaderpacks/MakeUp-UltraFast-9.5c-Low-Limited.zip. The sole change to upstream
+shaders/shaders.properties sets shadowEntities=false, shadowBlockEntities=false
+and shadowPlayer=true. The adjacent .zip.txt contains the initial Low settings.
+This variant is distributed under the same LGPL-3.0-or-later terms.
+
+Iris Shaders 1.8.8 for Fabric 1.21.1, LGPL-3.0-only, unmodified
+By coderbot, IMS212, Justsnoopy30, FoundationGames and contributors
+https://modrinth.com/mod/iris/version/zsoi0dso
+Source and build scripts for this version, available without charge:
+https://github.com/IrisShaders/Iris/tree/25d756f9c773879fb50e59626e5dd7f5bba1348f
+https://github.com/IrisShaders/Iris/archive/25d756f9c773879fb50e59626e5dd7f5bba1348f.zip
+
+See LGPL-3.0.txt and GPL-3.0.txt in this directory. These components are
+provided without warranty. The upstream projects do not endorse this pack.
