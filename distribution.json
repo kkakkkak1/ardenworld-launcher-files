@@ -160,9 +160,9 @@
                                             "name":  "RPG Project",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  5249740,
+                                                             "size":  5250749,
                                                              "url":  "https://kkakkkak1.github.io/ardenworld-launcher-files/servers/MyRPG-1.21.1/fabricmods/required/rpg-project-1.0.0-client.jar",
-                                                             "MD5":  "279914fa53c258ef9871fb408e0ed326"
+                                                             "MD5":  "485a30faf0895b7078491d9741b61508"
                                                          }
                                         },
                                         {
@@ -234,7 +234,7 @@
                                             "name":  "options.txt",
                                             "type":  "File",
                                             "artifact":  {
-                                                             "size":  433,
+                                                             "size":  927,
                                                              "url":  "https://kkakkkak1.github.io/ardenworld-launcher-files/servers/MyRPG-1.21.1/files/options.txt",
                                                              "path":  "options.txt"
                                                          }
