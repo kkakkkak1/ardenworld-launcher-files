@@ -160,9 +160,9 @@
                                             "name":  "RPG Project",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  5250749,
+                                                             "size":  5300216,
                                                              "url":  "https://kkakkkak1.github.io/ardenworld-launcher-files/servers/MyRPG-1.21.1/fabricmods/required/rpg-project-1.0.0-client.jar",
-                                                             "MD5":  "485a30faf0895b7078491d9741b61508"
+                                                             "MD5":  "7b341b655e6e5185c466be20e621e95f"
                                                          }
                                         },
                                         {
@@ -180,9 +180,9 @@
                                             "name":  "rpg-project-assets-1.0.0.rpa",
                                             "type":  "File",
                                             "artifact":  {
-                                                             "size":  239518839,
-                                                             "url":  "https://github.com/kkakkkak1/ardenworld-launcher-files/releases/download/assets-1.0.0-0b2748f9324b02ff/rpg-project-assets-1.0.0.rpa",
-                                                             "MD5":  "70cae07f3168e883d7749b4b5edf8ab3",
+                                                             "size":  261669429,
+                                                             "url":  "https://github.com/kkakkkak1/ardenworld-launcher-files/releases/download/assets-1.0.0-1f58bdf3203ed815/rpg-project-assets-1.0.0.rpa",
+                                                             "MD5":  "565a216a5a49b142db6ca62c9c60c99f",
                                                              "path":  "arden-assets/rpg-project-assets-1.0.0.rpa"
                                                          }
                                         },
