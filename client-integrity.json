@@ -2,7 +2,7 @@
     "schemaVersion":  1,
     "protocolVersion":  1,
     "serverId":  "MyRPG-1.21.1",
-    "packVersion":  "7431d69e3e387ec8a69d624617fd0115c0bd21039e32fa647c331e37cc112e5f",
+    "packVersion":  "4469999f6335fba623d1b2825b28847eec9958ad856bfe32b8032c9644fb6a72",
     "mods":  [
                  {
                      "moduleId":  "generated.fabricmod:fabric-api:0.116.10+1.21.1@jar",
@@ -43,8 +43,8 @@
                      "moduleId":  "com.kalrojack.rpgproject:rpg-project:1.0.0@jar",
                      "id":  "rpg-project",
                      "version":  "1.0.0",
-                     "size":  5300216,
-                     "sha256":  "404a42e61f7b156c86db1582071ac0e27d3d9ac24f5448e476adcb3de9acf0e3"
+                     "size":  5525134,
+                     "sha256":  "90113b8abf008be99c722a8855836fc7a6f27b563f994e3dcfb60a920c3ca77a"
                  },
                  {
                      "moduleId":  "net.caffeinemc.mods:sodium:0.6.13+mc1.21.1@jar",
